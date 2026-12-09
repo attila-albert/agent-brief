@@ -1,0 +1,13 @@
+[package]
+name = "agent-brief"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Write and check a six-line project brief before handing a task to an AI coding agent (Claude Code, Codex, Gemini CLI, local models)."
+homepage = "https://ninjabuilder.app"
+repository = "https://github.com/attila-albert/agent-brief"
+documentation = "https://docs.rs/agent-brief"
+readme = "README.md"
+keywords = ["ai", "agents", "prompt", "brief", "llm"]
+categories = ["development-tools", "text-processing"]
+authors = ["Ninja Builder Team"]

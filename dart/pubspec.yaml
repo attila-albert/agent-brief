@@ -1,0 +1,8 @@
+name: agent_brief
+description: Write and check a six-line project brief before handing a task to an AI coding agent such as Claude Code, Codex, Gemini CLI or a local model.
+version: 0.1.0
+homepage: https://ninjabuilder.app
+repository: https://github.com/attila-albert/agent-brief
+topics: [ai, agents, prompts, llm]
+environment:
+  sdk: ^3.0.0
