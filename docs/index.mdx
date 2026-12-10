@@ -1,0 +1,40 @@
+---
+title: agent-brief
+description: Write a six-line project brief before you hand a task to an AI coding agent.
+---
+
+# agent-brief
+
+A tiny, dependency-free helper for writing a **six-line project brief** before you hand a task to an AI coding agent such as Claude Code, Codex, Gemini CLI or a local model. Made by [Ninja Builder](https://ninjabuilder.app), a desktop app for building software with AI agents.
+
+## The six lines
+
+1. **For**: who will use it, in one sentence
+2. **Job**: the one thing version one must do end to end
+3. **Done when**: two to five checks you can do yourself
+4. **Out of scope**: what to leave for later
+5. **Stack**: limits on the tech
+6. **Report**: how the agent should tell you what changed
+
+## Go
+
+```go
+import brief "github.com/attila-albert/agent-brief"
+
+b := brief.Brief{
+    Audience:   "A yoga teacher who takes bookings by WhatsApp today",
+    Job:        "Students book a class and get a confirmation email",
+    Done:       []string{"I can book from my phone", "A full class shows as full"},
+    OutOfScope: []string{"payments", "accounts"},
+    Stack:      "Plain HTML and one serverless function",
+    Report:     "Short list of files changed and what to test",
+}
+problems := brief.Check(b) // empty when ready
+os.WriteFile("BRIEF.md", []byte(brief.Render(b)), 0o644)
+```
+
+## Other languages
+
+The same helper exists for PHP (Packagist), Rust (crates.io), Ruby (RubyGems), Dart (pub.dev), Erlang (Hex), Lua (LuaRocks), Elm, D, V, Crystal, Haxe and TypeScript (JSR). Source: [github.com/attila-albert/agent-brief](https://github.com/attila-albert/agent-brief).
+
+Save `BRIEF.md` in the project folder so every new chat with the agent starts from the same page. [Ninja Builder](https://ninjabuilder.app) writes and keeps this brief for you.
