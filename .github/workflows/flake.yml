@@ -1,0 +1,27 @@
+name: Publish flake
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+jobs:
+  flakehub:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: DeterminateSystems/determinate-nix-action@v3
+      - uses: DeterminateSystems/flakehub-push@main
+        with:
+          visibility: public
+          rolling: true
+  flakestry:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: flakestry/flakestry-publish@main
+        with:
+          version: "0.1.0"
