@@ -1,0 +1,7 @@
+{
+  "name": "agent-brief",
+  "description": "Six-line project brief for AI coding agents, by Ninja Builder",
+  "sidebar": [
+    { "group": "Guide", "pages": [ { "title": "Overview", "href": "/" } ] }
+  ]
+}
