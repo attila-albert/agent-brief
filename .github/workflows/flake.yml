@@ -2,6 +2,7 @@ name: Publish flake
 on:
   push:
     branches: [main]
+    tags: ["v*"]
   workflow_dispatch: {}
 jobs:
   flakehub:
@@ -24,4 +25,4 @@ jobs:
     steps:
       - uses: flakestry/flakestry-publish@main
         with:
-          version: "0.1.0"
+          version: ${{ github.ref_name }}
