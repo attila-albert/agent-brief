@@ -1,0 +1,25 @@
+version: 0.1.0
+name: agent-brief
+displayName: Agent brief check
+createdAt: "2026-12-10T07:00:00Z"
+description: Checks that a six-line project brief for an AI coding agent has all its parts before work starts.
+license: MIT
+homeURL: https://ninjabuilder.app
+keywords:
+  - ai
+  - agents
+  - brief
+  - claude-code
+  - ci
+links:
+  - name: Ninja Builder
+    url: https://ninjabuilder.app
+  - name: Source
+    url: https://github.com/attila-albert/agent-brief
+maintainers:
+  - name: Ninja Builder Team
+    email: support@ninjabuilder.app
+provider:
+  name: Ninja Builder
+install: |
+  opa eval -d agent_brief.rego -i brief.json "data.agent_brief.deny"
